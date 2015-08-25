@@ -1,4 +1,3 @@
-# Who Are We? #
 
 ###We are UVa.###
 
